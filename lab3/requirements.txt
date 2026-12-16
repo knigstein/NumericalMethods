@@ -1,0 +1,8 @@
+numpy
+scipy
+matplotlib
+pandas
+mujoco==3.3.7
+mediapy
+pillow
+jupyter
